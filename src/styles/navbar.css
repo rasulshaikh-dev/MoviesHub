@@ -1,0 +1,244 @@
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  z-index: 1000;
+
+  height: 70px;
+
+  padding: 0 4%;
+
+  display: flex;
+  align-items: center;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.95),
+    rgba(0, 0, 0, 0.75)
+  );
+
+  backdrop-filter: blur(8px);
+
+  transition: background 0.3s ease;
+}
+
+/* Netflix Logo */
+
+.MoviesHub {
+  flex-shrink: 0;
+
+  color: #e50914 !important;
+
+  font-size: 30px;
+  font-weight: 900;
+
+  letter-spacing: -1px;
+
+  text-decoration: none !important;
+
+  margin-right: 45px;
+
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo:hover {
+  color: #f6121d !important;
+  transform: scale(1.03);
+}
+
+/* Navigation */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+}
+
+.navbar-links a {
+  position: relative;
+
+  color: #e5e5e5 !important;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  text-decoration: none !important;
+
+  transition: color 0.2s ease;
+}
+
+.navbar-links a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -8px;
+
+  width: 0;
+  height: 2px;
+
+  background: #e50914;
+
+  transition: width 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #fff !important;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* Right side */
+
+.navbar-actions {
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+}
+
+.navbar-actions a {
+  color: #fff !important;
+
+  text-decoration: none !important;
+
+  font-size: 14px;
+
+  transition: color 0.2s ease;
+}
+
+.navbar-actions a:hover {
+  color: #b3b3b3 !important;
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+}
+
+/* Profile */
+
+.navbar-profile {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 4px;
+
+  background: #e50914;
+
+  font-size: 0 !important;
+}
+
+.navbar-profile::before {
+  content: "R";
+
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.navbar-profile:hover {
+  background: #f6121d;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .navbar {
+    height: 60px;
+    padding: 0 20px;
+  }
+
+  .navbar-logo {
+    font-size: 24px;
+    margin-right: 25px;
+  }
+
+  .navbar-links {
+    gap: 15px;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+
+  .navbar-actions {
+    gap: 12px;
+  }
+
+  .navbar-search {
+    font-size: 0 !important;
+  }
+
+  .navbar-search::before {
+    content: "🔍";
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 550px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-logo {
+    margin-right: 0;
+  }
+}
+
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-search form input {
+  width: 220px;
+  padding: 9px 12px;
+  background: rgba(0, 0, 0, 0.85);
+  border: 1px solid #fff;
+  border-radius: 3px;
+  color: #fff;
+  outline: none;
+  font-size: 13px;
+}
+
+.navbar-search form input::placeholder {
+  color: #bbb;
+}
+
+.search-toggle {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 27px;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.search-toggle:hover {
+  color: #e50914;
+}
+
+@media (max-width: 550px) {
+  .navbar-search form input {
+    width: 140px;
+  }
+}
